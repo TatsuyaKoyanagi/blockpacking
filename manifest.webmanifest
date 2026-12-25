@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "はこづめ工場",
+  "short_name": "はこづめ工場",
+  "description": "90秒でいくつ出荷できる？ ブロックを箱に隙間なく詰めるパズルゲーム",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#167f86",
+  "theme_color": "#14223a",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
